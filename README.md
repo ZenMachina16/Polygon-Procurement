@@ -2,7 +2,9 @@
 
 > Blockchain-based procurement and milestone payment system on Polygon PoS.  
 > Built for NEXUS 2026 Hackathon — Vivekanand Education Society Institute of Technology.
+## 🎥 Project Demo
 
+👉 [Watch Demo Video](https://drive.google.com/file/d/1wx-pX9hYNLGSLBzvGkOxiYgvKDF_J0iz/view)
 ---
 
 ## Table of Contents
