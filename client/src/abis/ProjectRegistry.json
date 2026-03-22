@@ -12842,10 +12842,110 @@
       "links": {},
       "address": "0x59d3631c86BbE35EF041872d502F218A39FBa150",
       "transactionHash": "0xe228dc3037b08dcda711a18d5554ef9f0be06ed0025c88fb5452a46e90e64ad1"
+    },
+    "1774033154324": {
+      "events": {},
+      "links": {},
+      "address": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+      "transactionHash": "0xf3c2b698d68323ca22eed37a1a95ce9f20595bc60007d4bac0faa8d27b6626b6"
+    },
+    "1774034007839": {
+      "events": {
+        "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": true,
+              "internalType": "address",
+              "name": "previousOwner",
+              "type": "address"
+            },
+            {
+              "indexed": true,
+              "internalType": "address",
+              "name": "newOwner",
+              "type": "address"
+            }
+          ],
+          "name": "OwnershipTransferred",
+          "type": "event"
+        },
+        "0xbb4637bbc1f7f92783410fb90807fcced52c1562da987ac649876f09a750a5e3": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": true,
+              "internalType": "uint256",
+              "name": "projectId",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "internalType": "string",
+              "name": "name",
+              "type": "string"
+            },
+            {
+              "indexed": false,
+              "internalType": "uint256",
+              "name": "budget",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "internalType": "address",
+              "name": "contractor",
+              "type": "address"
+            }
+          ],
+          "name": "ProjectCreated",
+          "type": "event"
+        },
+        "0x39419974cb0d304d866a3b6502d4890027bf815af3ca073361c086d373815ad7": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": true,
+              "internalType": "uint256",
+              "name": "projectId",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "internalType": "address",
+              "name": "account",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "internalType": "enum ProjectRegistry.Role",
+              "name": "role",
+              "type": "uint8"
+            }
+          ],
+          "name": "RoleAssigned",
+          "type": "event"
+        }
+      },
+      "links": {},
+      "address": "0x59d3631c86BbE35EF041872d502F218A39FBa150",
+      "transactionHash": "0x6ab863b91b05f85f4c9cb8fb98798fa263d0bf5aae8ea35e329e0886f35448be"
+    },
+    "1774044037582": {
+      "events": {},
+      "links": {},
+      "address": "0x0290FB167208Af455bB137780163b7B7a9a10C16",
+      "transactionHash": "0x6dfe9d679bcac2b0059439e612d5cde3d409a9d35e258bba279d04a0b0cf0b26"
+    },
+    "1774184502714": {
+      "events": {},
+      "links": {},
+      "address": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+      "transactionHash": "0xf3c2b698d68323ca22eed37a1a95ce9f20595bc60007d4bac0faa8d27b6626b6"
     }
   },
   "schemaVersion": "3.4.16",
-  "updatedAt": "2026-03-20T15:23:51.841Z",
+  "updatedAt": "2026-03-22T13:07:01.288Z",
   "networkType": "ethereum",
   "devdoc": {
     "errors": {

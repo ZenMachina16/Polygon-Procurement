@@ -19,7 +19,7 @@ export const NETWORKS = {
   local: {
     chainId:        '0x539', // 1337
     chainName:      'Ganache Local',
-    rpcUrls:        ['http://127.0.0.1:8545'],
+    rpcUrls:        ['http://127.0.0.1:7545'],
     nativeCurrency: { name: 'ETH', symbol: 'ETH', decimals: 18 },
   },
   amoy: {
